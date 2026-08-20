@@ -1,0 +1,101 @@
+h1 {
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+
+/* Hide all messages initially */
+
+#correct1,
+#incorrect1,
+#correct2,
+#incorrect2,
+#correct3,
+#incorrect3 {
+    display: none;
+}
+
+
+/* =========================
+   QUESTION 1
+   ========================= */
+
+/* Correct answer */
+
+#Modi:checked ~ #correct1 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: green;
+    color: white;
+}
+
+
+/* Incorrect answers */
+
+#Rahul:checked ~ #incorrect1,
+#Alia:checked ~ #incorrect1,
+#ViratKohli:checked ~ #incorrect1 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: red;
+    color: white;
+}
+
+
+/* =========================
+   QUESTION 2
+   ========================= */
+
+/* Correct answer */
+
+#Lotus:checked ~ #correct2 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: green;
+    color: white;
+}
+
+
+/* Incorrect answers */
+
+#Lily:checked ~ #incorrect2,
+#Sunflower:checked ~ #incorrect2,
+#Tulip:checked ~ #incorrect2 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: red;
+    color: white;
+}
+
+
+/* =========================
+   QUESTION 3
+   ========================= */
+
+/* Correct answer */
+
+#Tiger:checked ~ #correct3 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: green;
+    color: white;
+}
+
+
+/* Incorrect answers */
+
+#Lion:checked ~ #incorrect3,
+#Hen:checked ~ #incorrect3,
+#Elephant:checked ~ #incorrect3 {
+    display: block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: red;
+    color: white;
+}
